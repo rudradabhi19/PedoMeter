@@ -1,0 +1,4 @@
+com.pedo.app.test.app-androidTest-0 /Users/rudradabhi19/Pedo/app/build/generated/res/resValues/androidTest/debug
+com.pedo.app.test.app-mergeDebugAndroidTestResources-1 /Users/rudradabhi19/Pedo/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.pedo.app.test.app-mergeDebugAndroidTestResources-2 /Users/rudradabhi19/Pedo/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.pedo.app.test.app-merged_res-3 /Users/rudradabhi19/Pedo/app/build/intermediates/merged_res/debugAndroidTest

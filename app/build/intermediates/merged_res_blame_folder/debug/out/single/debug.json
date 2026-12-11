@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/layout_item_history.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/item_history.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_theme_toggle.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_theme_toggle.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_notification_walk.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_notification_walk.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_back.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_history.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_walk.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_walk.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/layout_activity_history.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_settings.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.pedo.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.pedo.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/mipmap-xxhdpi/ic_launcher.webp"
+    }
+]

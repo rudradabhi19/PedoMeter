@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-mergeDebugResources-36:/layout/item_history.xml",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.pedo.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.pedo.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-mergeDebugResources-36:/layout/activity_history.xml",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "/Users/rudradabhi19/.gradle/daemon/8.4/com.pedo.app-main-39:/layout/activity_main.xml"
+    }
+]
